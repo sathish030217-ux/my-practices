@@ -1,0 +1,12 @@
+<h1>Welcome to the Home Page!</h1>
+
+@for(city of cityArray$ | async; track city.id; let ind = $index) {
+    <p> Id: {{city.id}}, Name: {{city.name}}, Index : {{ind}} </p>
+  }
+
+@for(item of strArray; track $index) {
+	<p>{{item}}</p>
+}
+@empty {
+	<p>There are no elements.</p>
+} 
