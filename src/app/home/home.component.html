@@ -10,3 +10,24 @@
 @empty {
 	<p>There are no elements.</p>
 } 
+
+<table>
+  <tr>
+    <td><button (click)="getIncrement()">Increase</button></td>
+    <td><button (click)="getDecrement()">Decrease</button></td>
+  </tr>
+  <tr>
+    <td>{{(counter$ | async)?.count}} </td>
+  </tr>
+</table>
+<table>
+    
+  <tr><td [colSpan]="2">Logedin User</td></tr>
+  <tr><td>Name</td><td>email id</td></tr>
+  <tr *ngIf = "user$ | async as user"><td>
+    {{user.name}}
+  </td><td>
+    {{user.email}}
+  </td></tr>
+  
+</table>
